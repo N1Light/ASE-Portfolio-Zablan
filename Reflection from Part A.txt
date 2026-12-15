@@ -1,0 +1,9 @@
+Agentic Software Engineering is the process of building software systems with the help of AI agents. These agents can understand instructions, make their own decisions, use tools available to them, and adapt to changing situations with little to no human assistance.
+
+A traditional software application follows predefined instructions and rules to perform specific tasks. An AI agent is much broader than that as it can analyze information and make decisions needed to achieve a given objective. While traditional applications usually require manual programming for different scenarios, AI agents can adapt their programs based on context and available information.
+
+AI agents are continuously evolving, so Agile methods are appropriate for being able to adapt just as much as AI agents. Through iterative development, regular testing, and feedback, developers can identify weaknesses, improve performance, and adjust the system as requirements change.
+
+Developers should always consider several risks, including inaccurate outputs, security vulnerabilities, data breaches, and unintended actions. Since autonomous agents can make decisions and interact with external systems, mistakes may lead to financial losses, compromised information, or system failures.
+
+Human oversight is important because AI agents are not always accurate, reliable, or capable of understanding every situation. We should always remember to check if our AI applications are valid, reliable, accurate, and robust.
